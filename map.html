@@ -320,9 +320,9 @@
         <div class="rule"></div>
         <h2>The corridor, not a pin</h2>
         <p>This map shows the <strong>vicinity</strong> — never a live location, never an exact spot. Coach rolls somewhere inside the gold circle, and the circle moves leg by leg as he rides. That's deliberate: close enough to know he's coming toward your town, never precise enough to find his tent.</p>
-        <p><strong>Current vicinity:</strong> near Richmond Hill / Savannah, GA — rolling toward Midway, GA Nov 13, then down the Georgia coast toward Florida and Key West.</p>
+        <p><strong>Current vicinity:</strong> Florida&rsquo;s Space Coast — rolling south through Florida toward Key West (coarse vicinity, Dec 3, 2026).</p>
       </div>
-      <div id="map" role="application" aria-label="Map of Coach RODA's forward route corridor across America, with a large vicinity circle in coastal Georgia"></div>
+      <div id="map" role="application" aria-label="Map of Coach RODA's forward route corridor across America, with a large vicinity circle on Florida's Space Coast"></div>
       <p style="margin-top:14px; color:var(--ink2)">The line is the declared corridor: CHARLESTON, SC → KEY WEST, FL → ARKANSAS HIGH COUNTRY, AR → SOUTH PADRE ISLAND, TX → UTAH CLIFFS LOOP, UT → IDAHO HOT SPRINGS, ID → THE BORDER → PRUDHOE BAY, AK. The counter is a checkpoint, never the story's final number — he's Ride Or Die forever.</p>
       <p style="margin-top:10px; color:var(--ink2)">🍔 One gold-dot stop sits off the line, on a friend's word: <strong>Birmingham, AL — Blaze Burgers</strong>, where Lee Locs says the burgers are on him whenever Coach comes through. Coach aims to collect — up the Underground Railroad, then cut over.</p>
       <div class="cta-band">
@@ -354,9 +354,9 @@
     { name: 'Birmingham, AL — Blaze Burgers', ll: [33.52, -86.80], note: "Lee Locs told Coach: 'whenever you come through Birmingham I got the burgers.' A friend of the road — Coach aims to cut over on the Underground Railroad leg and collect." }
   ];
   friends.forEach(function(s){ L.circleMarker(s.ll, { radius: 8, color: '#171410', weight: 2, fillColor: '#e8a33d', fillOpacity: 0.95 }).addTo(map).bindPopup('<b>' + s.name + '</b><br>' + s.note); });
-  var vicinity = L.circle([32.02, -81.20], {
+  var vicinity = L.circle([28.4, -80.7], {
     radius: 40234, color: '#e8a33d', weight: 2, opacity: 0.9, fillColor: '#e8a33d', fillOpacity: 0.18
-  }).addTo(map).bindPopup("<b>Coach's current vicinity</b><br>Near Richmond Hill / Savannah, GA — rolling toward Midway, GA Nov 13.<br>Updated by leg, never a live pin.");
+  }).addTo(map).bindPopup("<b>Coach's current vicinity</b><br>Florida&rsquo;s Space Coast — rolling south toward Key West. Dec 3, 2026.<br>Updated by leg, never a live pin.");
   map.fitBounds(L.latLngBounds([[24, -152], [71, -76]]).pad(0.05));
 })();
 </script>
@@ -373,7 +373,7 @@
       <a href="press.html">Press</a>
       <a href="https://gofund.me/9c9464a4e" target="_blank" rel="noopener">Support the Ride</a>
     </nav>
-    <p style="margin:0">Coach RODA · Ride Or Die America · Solo across America since 2023 · 66,000+ miles · 1,310 days</p>
+    <p style="margin:0">Coach RODA · Ride Or Die America · Solo across America since 2023 · 66,000+ miles · 1,311 days</p>
     <p style="margin:8px 0 0">Official website: <a href="https://rideordieamerica.com/">rideordieamerica.com</a></p>
     <small>Transformation is the product. Endurance is the evidence. Cycling is the delivery vehicle. · Make it an Unbelievable Day.</small>
   </div>
